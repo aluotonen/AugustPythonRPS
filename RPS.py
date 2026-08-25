@@ -17,6 +17,9 @@ def determineWinner(pChoice, cChoice):
     elif (pChoice == "rock" and cChoice == "scissors") or (pChoice == "paper" and cChoice == "rock") or (pChoice == "scissors" and cChoice == "paper"):
         print("")
         print("You win!")
+    elif pChoice == "dynamite":
+        print("")
+        print("You win! Dynamite beats everything!")
     else:
         print("")
         print("Computer wins!")
